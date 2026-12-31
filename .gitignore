@@ -1,0 +1,47 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Native build outputs & Rust target caches
+native/*/target/
+native/bin/*.dll
+native/bin/*.exe
+native/bin/*.so
+native/bin/*.dylib
+native/bin/*.pdb
+native/bin/*.lib
+native/bin/*.exp
+
+# Large downloaded ASR models (download separately from HuggingFace)
+models/tinyasr/*.tzf
+models/tinyasr/*.tzf.gz
+models/tinyasr/*.onnx
+models/tinyasr/*.bin
+models/tinyasr/*.tpar
+
+# Generated test outputs, transcripts, checkpoints, and local secrets
+test_outputs/
+transcripts_docx/
+output_docx/
+reviewed_docx/
+*.checkpoint.json
+*.docx
+.env
+.env.*
+!.env.example
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

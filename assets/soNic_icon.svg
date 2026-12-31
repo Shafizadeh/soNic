@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <defs>
+    <!-- Soft inner-bevel gradients echoing the 3 glossy flowing strokes of miRacle -->
+    <linearGradient id="gOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB833"/>
+      <stop offset="55%" stop-color="#FF9500"/>
+      <stop offset="100%" stop-color="#E66A00"/>
+    </linearGradient>
+    <linearGradient id="gPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3D7F"/>
+      <stop offset="55%" stop-color="#FF005C"/>
+      <stop offset="100%" stop-color="#C90048"/>
+    </linearGradient>
+    <linearGradient id="gPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BF3DF0"/>
+      <stop offset="55%" stop-color="#9A14C7"/>
+      <stop offset="100%" stop-color="#6B0A91"/>
+    </linearGradient>
+    <linearGradient id="gBlue" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="252">
+      <stop offset="0%" stop-color="#2842FF"/>
+      <stop offset="100%" stop-color="#1429E0"/>
+    </linearGradient>
+    <filter id="softInner" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.2" flood-color="#000000" flood-opacity="0.14"/>
+    </filter>
+    <filter id="cardGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#7A0045" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+<rect x="10" y="10" width="240" height="240" rx="54" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="4"/><g transform="translate(30, 30)"><g filter="url(#cardGlow)">  <path d="M 34.0,46.0 C 65.0,61.1 63.2,91.4 58.8,113.0 C 53.4,136.7 46.1,149.7 34.0,154.0 C 21.9,149.7 14.6,136.7 9.2,113.0 C 4.8,91.4 3.0,61.1 34.0,46.0 Z" fill="url(#gOrange)"/>  <path d="M 98.0,0.0 C 132.5,28.0 130.4,84.0 125.6,124.0 C 119.6,168.0 111.5,192.0 98.0,200.0 C 84.5,192.0 76.4,168.0 70.4,124.0 C 65.6,84.0 63.5,28.0 98.0,0.0 Z" fill="url(#gPink)"/>  <path d="M 162.0,32.0 C 193.1,51.0 191.2,89.1 186.8,116.3 C 181.4,146.2 174.2,162.6 162.0,168.0 C 149.8,162.6 142.6,146.2 137.2,116.3 C 132.8,89.1 130.9,51.0 162.0,32.0 Z" fill="url(#gPurple)"/></g></g></svg>

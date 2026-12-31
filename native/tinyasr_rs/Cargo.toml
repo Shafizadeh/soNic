@@ -1,0 +1,15 @@
+[package]
+name = "tinyasr_rs"
+version = "1.0.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Streaming Rust CLI/server wrapper over vendored TinyASR (INT4 Zipformer + Silero VAD + TinyPar + TinyLID) for soNic."
+
+[dependencies]
+tinyasr = { path = "../tinyasr_vendor" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

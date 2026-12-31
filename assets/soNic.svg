@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 684 300" width="684" height="300">
+  <defs>
+    <!-- Soft inner-bevel gradients echoing the 3 glossy flowing strokes of miRacle -->
+    <linearGradient id="gOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB833"/>
+      <stop offset="55%" stop-color="#FF9500"/>
+      <stop offset="100%" stop-color="#E66A00"/>
+    </linearGradient>
+    <linearGradient id="gPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3D7F"/>
+      <stop offset="55%" stop-color="#FF005C"/>
+      <stop offset="100%" stop-color="#C90048"/>
+    </linearGradient>
+    <linearGradient id="gPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BF3DF0"/>
+      <stop offset="55%" stop-color="#9A14C7"/>
+      <stop offset="100%" stop-color="#6B0A91"/>
+    </linearGradient>
+    <linearGradient id="gBlue" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="252">
+      <stop offset="0%" stop-color="#2842FF"/>
+      <stop offset="100%" stop-color="#1429E0"/>
+    </linearGradient>
+    <filter id="softInner" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.2" flood-color="#000000" flood-opacity="0.14"/>
+    </filter>
+    <filter id="cardGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#7A0045" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+<g filter="url(#cardGlow)">  <path d="M 72.0,98.0 C 103.0,113.1 101.2,143.4 96.8,165.0 C 91.4,188.7 84.2,201.7 72.0,206.0 C 59.9,201.7 52.6,188.7 47.2,165.0 C 42.8,143.4 41.0,113.1 72.0,98.0 Z" fill="url(#gOrange)"/>  <path d="M 136.0,52.0 C 170.5,80.0 168.4,136.0 163.6,176.0 C 157.6,220.0 149.5,244.0 136.0,252.0 C 122.5,244.0 114.4,220.0 108.4,176.0 C 103.6,136.0 101.5,80.0 136.0,52.0 Z" fill="url(#gPink)"/>  <path d="M 200.0,84.0 C 231.1,103.0 229.2,141.1 224.8,168.3 C 219.4,198.2 212.2,214.6 200.0,220.0 C 187.8,214.6 180.6,198.2 175.2,168.3 C 170.8,141.1 168.9,103.0 200.0,84.0 Z" fill="url(#gPurple)"/></g><text x="270" y="250" font-family="Segoe UI Black, Arial Black, sans-serif" font-weight="900" font-size="162" letter-spacing="-4" fill="url(#gBlue)">so</text><g fill="url(#gBlue)">  <rect x="458.0" y="48.0" width="44.9" height="204.0" rx="2"/>  <rect x="592.6" y="48.0" width="44.9" height="204.0" rx="2"/>  <polygon points="459.8,48.0 517.2,48.0 635.7,252.0 578.3,252.0"/></g><text x="576.2" y="199.0" transform="rotate(59.85 576.2 199.0)" font-family="Segoe UI Black, Arial Black, Segoe UI, sans-serif" font-weight="900" font-size="41.8" letter-spacing="1.8" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">ic</text></svg>

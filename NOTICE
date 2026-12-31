@@ -1,0 +1,22 @@
+soNic — Voice & Screen Transcriber
+Copyright 2026 soNic contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE),
+matching the license of the vendored tinyasr speech recognition library.
+
+Third-Party Components and Notices
+----------------------------------
+
+1. tinyasr (vendored under native/tinyasr_vendor/)
+   Repository : https://github.com/dkaraush/tinyasr
+   License    : Apache License 2.0 (see native/tinyasr_vendor/LICENSE)
+   Models     : https://huggingface.co/TelegramMessenger/TinyASR (Apache-2.0)
+                Trained primarily on YODAS v3 (ESPnet, CC BY 3.0)
+
+2. Silero VAD (silero_vad.onnx used with tinyasr / faster-whisper)
+   Repository : https://github.com/snakers4/silero-vad
+   License    : MIT License
+
+Optional Python runtime dependencies (faster-whisper, google-genai,
+python-docx, numpy, pytest) are installed separately via pip/uv and remain
+subject to their respective upstream licenses.
